@@ -29,7 +29,7 @@ public class AdvancedSecurityService {
     /**
      * HR 부서원만 접근 가능한 기능
      */
-    @PreAuthorize("@customSecurity.isDepartmentMember(T(com.example.method_security_demo.model.User$Department).HR, authentication)")
+    @PreAuthorize("@customSecurity.isDepartmentMember(T(com.example.method_security.model.Department).HR, authentication)")
     public List<User> getEmployeeRecords() {
         log.info("👥 직원 기록 조회 - HR 부서원만");
         return userRepository.findAll();

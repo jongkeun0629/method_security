@@ -20,6 +20,5 @@ public class CreatePostRequest {
     @Size(min = 1, max = 1000, message = "내용은 1자 이상 1000자 이내여야 합니다.")
     private String content;
 
-    @Builder.Default
-    private boolean isPublic = true;
+    private boolean isPublic;
 }
